@@ -1,5 +1,6 @@
-SIXM FOR WINDOWS | FIRST-TIME INSTALL
-====================================
+FASTERMP FOR WINDOWS | FIRST-TIME INSTALL
+========================================
+(FasterMP was previously called SixM.)
 
 FasterMP is a mod, not the game. Before you start, make sure your runner
 (LarpCity, VODKA, larp-amd, MiniXS, Darner, ReVIctory, OceanDrive...)

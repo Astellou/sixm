@@ -1,5 +1,7 @@
 # FasterMP documentation
 
+FasterMP was previously called SixM. File names and commands keep the old name (`sixm.dll`, `sixm-server`, `mod sixm ...`).
+
 Pick what you want to do. FasterMP is independent and is not affiliated with Rockstar Games, Take-Two Interactive or FiveM.
 
 ## Play
