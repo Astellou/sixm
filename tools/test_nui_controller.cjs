@@ -178,6 +178,8 @@ check('mods/sixm/src/directory/index.html',bindings+`
 const picker=by('pad-menu');
 picker.focus();pad('accept');
 assert(document.querySelector('[role=dialog]'),'A opens the button list');
+{const chosen=getComputedStyle(document.activeElement),sheet=getComputedStyle(document.querySelector('[role=dialog]>section'));
+assert(chosen.borderTopColor==='rgb(192, 250, 84)'&&sheet.backgroundColor==='rgb(17, 20, 24)','The list is in FasterMP colours, lime on near-black: '+chosen.borderTopColor+' '+sheet.backgroundColor);}
 pad('up');assert(document.activeElement.textContent==='Unbound'||document.activeElement.textContent==='A','The list stays in its ends');
 pad('back');
 assert(!document.querySelector('[role=dialog]')&&picker.value==='1'&&sent.length===0,'First B closes the list, not the page');
